@@ -20,6 +20,14 @@ export const downloads = [
     service: { slug: 'metal-detector-validation', label: 'Metal detector validation' },
   },
   {
+    file: 'wheeler-metal-detector-validation-checklist',
+    title: 'Metal Detector Validation Checklist',
+    description:
+      'A template for your annual metal detector validation: preparation and records, reject system and fail-safe checks, a detection testing grid for every product and position, and sign-off.',
+    pages: 'Pages 1–2: the checklist. Page 3: how to validate a metal detector.',
+    service: { slug: 'metal-detector-validation', label: 'Metal detector validation' },
+  },
+  {
     file: 'wheeler-x-ray-verification-log',
     title: 'X-Ray Inspection Verification Log',
     description:

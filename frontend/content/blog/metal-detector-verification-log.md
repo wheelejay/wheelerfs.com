@@ -69,6 +69,8 @@ Running X-ray inspection or magnets too? We have matching free logs:
 - **[X-Ray Inspection Verification Log (PDF)](/downloads/wheeler-x-ray-verification-log.pdf)**: the same checks, with an extra column for glass, stone, or bone test pieces
 - **[Magnet Inspection & Cleaning Log (PDF)](/downloads/wheeler-magnet-inspection-log.pdf)**: condition, captured metal, cleaning, and re-installation for every magnet
 
+For your annual validation, use our **[Metal Detector Validation Checklist (PDF)](/downloads/wheeler-metal-detector-validation-checklist.pdf)**.
+
 ## Verification isn't validation
 
 The log shows your detector is working **right now**. **Validation** proves it finds and rejects your specified test pieces in every product you run, with every fail-safe tested, and auditors expect it at least once a year. QA should also review and sign the verification logs regularly.

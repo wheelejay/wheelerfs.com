@@ -28,7 +28,7 @@ In most food plants, the metal detector is a **critical control point (CCP)** in
 - When you add a new product, package type, or line speed
 - When a customer or certification body requires it
 
-**Free download:** our [metal detector verification log (PDF)](/downloads/wheeler-metal-detector-verification-log.pdf), with a one-page guide to running operator checks.
+**Free downloads:** our [metal detector verification log (PDF)](/downloads/wheeler-metal-detector-verification-log.pdf) for daily checks, and our [metal detector validation checklist (PDF)](/downloads/wheeler-metal-detector-validation-checklist.pdf) for your annual validation.
 
 ## Your metal detector as a HACCP critical control point
 
