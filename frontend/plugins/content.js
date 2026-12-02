@@ -208,7 +208,7 @@ function homeHtml(services, posts) {
     '<p>Independent, third-party validation that keeps your foreign material and temperature controls audit-ready for FDA, USDA, SQF, and BRCGS.</p>',
     `<ul>${serviceItems}</ul></section>`,
     '<section id="pricing"><h2>Validation &amp; Calibration Pricing</h2>',
-    '<p>Mixed equipment on one visit: the most expensive unit is billed at its first-unit price, and every other metal detector, X-ray system, or magnet at its additional-unit price. Annual service contracts save 5% (2 visits a year), 10% (quarterly), or 20% (monthly).</p></section>',
+    '<p>Mixed equipment on one visit: there is only one first-unit price per visit. The most expensive unit is billed at its first-unit price, and everything else done the same day, including thermometers and hygrometers, at its additional-unit price. Annual service contracts save 5% (2 visits a year), 10% (quarterly), or 20% (monthly).</p></section>',
     '<section id="why-us"><h2>Why Choose Wheeler Food Safety?</h2><ul>',
     '<li>Specialized expertise in metal detectors, X-ray systems, magnets, and temperature mapping</li>',
     '<li>Independent, audit-ready documentation for FDA, USDA, and GFSI schemes</li>',

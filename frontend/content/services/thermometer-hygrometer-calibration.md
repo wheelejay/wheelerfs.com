@@ -39,13 +39,15 @@ A calibration is the comparison against a traceable reference and the documented
 
 ## Pricing
 
-| Device | First device | Each additional, same visit |
+| Device | First unit | Each additional, same visit |
 |---|---|---|
 | Thermohygrometer (2 points, RH + temp) | $195 | $60 |
 | Temperature probe, removable (ice point + operating point) | $175 | $90 |
 | Temperature gauge, fixed (in place, at operating temp) | $175 | $90 |
 | Fridge, freezer, or room thermometer | $125 | $40 |
 
-The first device of each kind is billed at the first-device price, and every other device of that kind on the same visit at the additional price. Instruments can be calibrated on the same visit as your metal detector, X-ray, and magnet validations.
+There's only one first-unit price per visit. The most expensive device or unit on the visit is billed at its first-unit price, and everything else done the same day at its additional price. For example, 3 thermohygrometers and 4 fridge thermometers: $195 + 2 × $60 + 4 × $40 = $475.
+
+Instruments can be calibrated on the same visit as your metal detector, X-ray, and magnet validations. Book them together and every device is billed at the additional price: 1 metal detector and 3 thermohygrometers is $650 + 3 × $60 = $830.
 
 Ready to schedule? [Contact us](/#contact) with a list of your devices.

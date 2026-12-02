@@ -43,6 +43,9 @@ Page: https://wheelerfs.com/services/metal-detector-validation
   BRCGS audits.
 - Price: $650 for the first unit, $250 for each additional unit validated on
   the same visit.
+- Works on every brand and type of metal detector: conveyor, gravity-fall,
+  pipeline, and metal detectors on tablet presses and capsule lines
+  (supplement and pharmaceutical-style lines).
 
 - Customers often ask for "metal detector calibration". That's what this
   service covers: validation proves the detector finds and rejects the
@@ -110,28 +113,31 @@ Page: https://wheelerfs.com/services/thermometer-hygrometer-calibration
 - Wheeler Food Safety's reference standards are calibrated by an accredited
   lab and are NIST-traceable. Do not say Wheeler itself is ISO 17025 or A2LA
   accredited, and don't call it an accredited calibration.
-- Prices (first device of that kind / each additional device of the same kind
-  on the same visit):
+- Prices (first-unit price / additional price; see "How multi-unit visits are
+  billed" for which device gets the first-unit price):
   - Thermohygrometer (2 points, RH + temp): $195 / $60
   - Temperature probe, removable (ice point + operating point): $175 / $90
   - Temperature gauge, fixed (in place, at operating temperature): $175 / $90
   - Fridge, freezer, or room thermometer: $125 / $40
 
 ## How multi-unit visits are billed
-Metal detectors, X-ray systems, and magnets validated on the same visit are
-billed together:
-- The single most expensive unit on the visit is billed at its first-unit
-  price (an X-ray system if there is one, otherwise a metal detector,
-  otherwise a magnet).
-- Every other unit, of any type, is billed at that type's additional-unit
-  price (X-ray $300, metal detector $250, magnet $150).
+Everything done on the same visit (the same day) is billed together, including
+thermometers and hygrometers:
+- There is only one first-unit price per visit. The single most expensive unit
+  on the visit gets it (an X-ray system if there is one, otherwise a metal
+  detector, then a magnet, thermohygrometer, temperature probe or gauge, and
+  fridge, freezer, or room thermometer).
+- Every other unit or device, of any type, is billed at that type's additional
+  price (X-ray $300, metal detector $250, magnet $150, thermohygrometer $60,
+  probe or gauge $90, fridge/freezer/room thermometer $40).
 - Example: 2 X-ray systems and 3 metal detectors = $700 + $300 + 3 x $250 =
   $1,750.
+- Example: 1 metal detector and 3 thermohygrometers = $650 + 3 x $60 = $830.
+- Example: 3 thermohygrometers and 4 fridge thermometers = $195 + 2 x $60 +
+  4 x $40 = $475.
+- Work done on a different day is a separate visit with its own first-unit
+  price.
 - Temperature mapping is quoted separately.
-- Thermometer and hygrometer calibration is priced per kind of device, on its
-  own: the first device of each kind at its first-device price and the rest of
-  that kind at the additional price. Example: 3 thermohygrometers and 4 fridge
-  thermometers = $195 + 2 x $60 + $125 + 3 x $40 = $560.
 Use the estimate_price tool for any calculation.
 
 ## Annual service contracts (best value)

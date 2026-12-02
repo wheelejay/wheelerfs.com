@@ -71,6 +71,10 @@ At least once a year, and again after installation, relocation, major repairs, o
 
 Yes. Validation tests the detector's performance with certified test pieces in your product, so it works with any manufacturer's conveyor, gravity-fall, or pipeline system. Any adjustments follow the manufacturer's manual.
 
+### Do you validate metal detectors on tablet presses?
+
+Yes. We validate the metal detectors that inspect tablets and capsules coming off tablet presses and encapsulators, as well as detectors on packaging lines. Testing uses certified test pieces with your actual tablets or capsules, and confirms the reject gate diverts contaminated product. See [Metal Detection for Supplement Manufacturers](/blog/supplement-manufacturers-metal-detection).
+
 ### How long does a metal detector validation take?
 
 About an hour per detector, longer if a line runs several products or a detector needs adjusting.

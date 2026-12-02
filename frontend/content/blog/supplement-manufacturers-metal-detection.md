@@ -48,7 +48,7 @@ A validation shows that your metal detector or X-ray system finds and rejects th
 
 ## How we help Utah supplement manufacturers
 
-Wheeler Food Safety validates [metal detectors](/services/metal-detector-validation), [X-ray systems](/services/x-ray-system-validation), and [magnets](/services/magnet-validation) for supplement and food manufacturers across Utah, from Salt Lake County to Lehi, American Fork, Orem, Provo, and Spanish Fork. Every unit gets a signed certificate with a QR code anyone can scan to confirm it's genuine. Ask us about the specific detectors and magnets on your lines.
+Wheeler Food Safety validates [metal detectors](/services/metal-detector-validation), [X-ray systems](/services/x-ray-system-validation), and [magnets](/services/magnet-validation) for supplement and food manufacturers across Utah, from Salt Lake County to Lehi, American Fork, Orem, Provo, and Spanish Fork. That includes the metal detectors on **tablet presses and encapsulators**, not just those on packaging lines. Every unit gets a signed certificate with a QR code anyone can scan to confirm it's genuine.
 
 For day-to-day checks, download our [free metal detector verification log](/blog/metal-detector-verification-log).
 
