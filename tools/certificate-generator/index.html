@@ -3008,12 +3008,21 @@ var qrcode=(function(){var P=function(x,w){var g=236,l=17,n=x,s=O[w],t=null,r=0,
       serviceDate: rows.map(x => x.validation_date).sort()[0] || '', certNos: rows.map(x => x.cert_no) });
     const price = (type, role) => db.settings.prices.find(p => p.certType === type && p.role === role) || db.settings.prices.find(p => p.certType === type);
     bill.lines = [];
-    // instruments: first device of each kind at the first-device price, the rest at the additional price
-    for (const type of ['md', 'xr', 'mg', 'th', 'tp', 'tpf', 'tpr']) rows.filter(x => priceGroup(x.cert_type || 'md', x.probe_kind) === type).forEach((x, i) => {
-      const p = price(type, i === 0 ? 'first' : 'additional');
-      bill.lines.push({ item: p?.id || '', qty: 1, price: p?.price || '', taxable: p ? p.taxable !== false : true,
-        description: `${p?.name || (TAG[type] || 'Temperature device') + (TAG[type] && !isInst(type) ? ' validation' : ' calibration')}: ${x.cert_no}${x.serial ? ', S/N ' + x.serial : x.asset_id ? ', ' + x.asset_id : ''}` });
-    });
+    // One first-unit price per visit (per day): the unit with the highest first-unit price gets it,
+    // and every other unit that day, of any type, is billed at its additional price.
+    const ORDER = ['xr', 'md', 'mg', 'th', 'tp', 'tpf', 'tpr'];
+    const days = [...new Set(rows.map(x => x.validation_date || ''))].sort();
+    for (const day of days) {
+      const units = rows.filter(x => (x.validation_date || '') === day)
+        .map(x => ({ x, type: priceGroup(x.cert_type || 'md', x.probe_kind) }))
+        .sort((a, b) => (Number(price(b.type, 'first')?.price) || 0) - (Number(price(a.type, 'first')?.price) || 0)
+          || ORDER.indexOf(a.type) - ORDER.indexOf(b.type) || a.x.cert_no.localeCompare(b.x.cert_no));
+      units.forEach(({ x, type }, i) => {
+        const p = price(type, i === 0 ? 'first' : 'additional');
+        bill.lines.push({ item: p?.id || '', qty: 1, price: p?.price || '', taxable: p ? p.taxable !== false : true,
+          description: `${p?.name || (TAG[type] || 'Temperature device') + (TAG[type] && !isInst(type) ? ' validation' : ' calibration')}: ${x.cert_no}${x.serial ? ', S/N ' + x.serial : x.asset_id ? ', ' + x.asset_id : ''}${days.length > 1 && day ? ' (' + fmtDate(day) + ')' : ''}` });
+      });
+    }
     if (!bill.lines.length) bill.lines = blankBill('invoice').lines;
     dlgR.close(); setMode('billing');
     toast(`Invoice started for ${name}: ${rows.length} unit${rows.length === 1 ? '' : 's'}. Check prices, then Auto and Save.`);
@@ -3028,7 +3037,7 @@ var qrcode=(function(){var P=function(x,w){var g=236,l=17,n=x,s=O[w],t=null,r=0,
     $('#billTabs').querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.tab === billTab));
     const tools = $('#billTools'), body = $('#billBody');
     if (billTab === 'prices') {
-      tools.innerHTML = '<span class="hint">Prices fill in when you pick an item on a line. "Invoice" from Records uses the first-unit / additional-unit prices for each equipment type.</span>';
+      tools.innerHTML = '<span class="hint">Prices fill in when you pick an item on a line. "Invoice" from Records bills one first-unit price per visit day, on the most expensive unit; every other unit that day gets its additional price.</span>';
       body.innerHTML = `<table class="rec-table price-table"><tr><th>Item</th><th>Price</th><th>Used for</th><th>Taxable</th><th></th></tr>
         ${db.settings.prices.map((p, i) => `<tr><td><input data-price="${i}" data-f="name" value="${esc(p.name)}" style="min-width:300px"></td>
           <td><input data-price="${i}" data-f="price" type="number" step="0.01" value="${esc(p.price)}" style="width:100px"></td>

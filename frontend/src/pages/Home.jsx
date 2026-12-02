@@ -207,8 +207,7 @@ const Home = () => {
             ))}
           </div>
           <p className="pricing-mix-note">
-            <strong>Mixed equipment on one visit?</strong> The most expensive unit is billed at its first-unit price, and every other unit (metal detectors, X-ray systems, and magnets) at its additional-unit price. For example, 2 X-ray systems and 3 metal detectors: $700 + $300 + 3 × $250 = $1,750.
-            Thermometers and hygrometers are priced per kind of device: the first of each kind at its first-device price, the rest at the additional price.
+            <strong>Mixed equipment on one visit?</strong> There's only one first-unit price per visit. The most expensive unit is billed at its first-unit price, and everything else done the same day, including thermometers and hygrometers, at its additional-unit price. For example, 2 X-ray systems and 3 metal detectors: $700 + $300 + 3 × $250 = $1,750.
           </p>
           {/* Annual Service Contracts */}
           <div style={{ maxWidth: '900px', margin: '0 auto', marginTop: '2.5rem' }}>

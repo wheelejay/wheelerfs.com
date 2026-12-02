@@ -1,7 +1,7 @@
 ---
 title: "Metal Detector False Rejects: Causes and Fixes for Food Plants"
 seoTitle: "Metal Detector False Rejects: Causes & Fixes"
-date: 2026-12-07
+date: 2027-01-13
 excerpt: A metal detector rejecting good product costs money and tempts people to lower sensitivity. The usual causes of false rejects, and how to fix them safely.
 draft: false
 ---

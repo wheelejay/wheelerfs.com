@@ -1,7 +1,7 @@
 ---
 title: "Magnet Gauss Test vs. Pull Test: Which Proves Your Food Plant Magnets Work?"
 seoTitle: "Magnet Gauss Test vs. Pull Test for Food Plants"
-date: 2026-12-10
+date: 2027-01-27
 excerpt: Gauss readings and pull tests both measure magnet strength, but differently. How each works, their limits, and how to set limits for rare earth magnets.
 draft: false
 ---

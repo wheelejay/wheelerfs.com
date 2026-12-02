@@ -123,17 +123,16 @@ function cleanHistory(raw) {
   return out[out.length - 1].role === 'user' ? out : null;
 }
 
-// Per-visit pricing for metal detectors, X-ray systems, and magnets.
-// The most expensive unit on the visit is billed at its first-unit price;
-// every other unit, of any type, at that type's additional-unit price.
+// Per-visit pricing. One visit (one day) has a single first-unit price: the most
+// expensive unit on the visit is billed at its first-unit price, and every other
+// unit or device, of any type, at that type's additional price.
 const PRICES = {
   xray_systems: { label: 'X-ray system', first: 700, additional: 300 },
   metal_detectors: { label: 'Metal detector', first: 650, additional: 250 },
   magnets: { label: 'Magnet', first: 350, additional: 150 },
 };
 
-// Thermometer and hygrometer calibration is priced per kind of device: the first
-// device of each kind at its first-device price, the rest at the additional price.
+// Thermometers and hygrometers follow the same rule as the equipment above.
 const INSTRUMENT_PRICES = {
   thermohygrometers: { label: 'Thermohygrometer', first: 195, additional: 60 },
   removable_probes: { label: 'Removable temperature probe', first: 175, additional: 90 },
@@ -151,34 +150,25 @@ function estimate(counts) {
   const lines = [];
   let sum = 0;
   let firstUsed = false;
-  // PRICES is ordered most to least expensive, so the first type with units gets the first-unit price
-  for (const u of units) {
-    if (u.count === 0) continue;
+  // one first-unit price per visit: it goes to the type with the highest first-unit price
+  const byPrice = [...units, ...instruments].filter((u) => u.count > 0).sort((a, b) => b.first - a.first);
+  for (const u of byPrice) {
+    const name = u.label.toLowerCase();
     let extra = u.count;
     if (!firstUsed) {
-      lines.push(`1 ${u.label.toLowerCase()} at the first-unit price: $${u.first}`);
+      lines.push(`1 ${name} at the first-unit price: $${u.first}`);
       sum += u.first;
       extra -= 1;
       firstUsed = true;
     }
     if (extra > 0) {
-      lines.push(`${extra} ${u.label.toLowerCase()}${extra > 1 ? 's' : ''} at $${u.additional} each (additional units): $${extra * u.additional}`);
+      lines.push(`${extra} ${name}${extra > 1 ? 's' : ''} at $${u.additional} each (additional units): $${extra * u.additional}`);
       sum += extra * u.additional;
-    }
-  }
-  for (const u of instruments) {
-    if (u.count === 0) continue;
-    const name = u.label.toLowerCase();
-    lines.push(`1 ${name} at the first-device price: $${u.first}`);
-    sum += u.first;
-    if (u.count > 1) {
-      lines.push(`${u.count - 1} more ${name}${u.count > 2 ? 's' : ''} at $${u.additional} each: $${(u.count - 1) * u.additional}`);
-      sum += (u.count - 1) * u.additional;
     }
   }
   return {
     ok: true,
-    message: `${lines.join('\n')}\nTotal for one visit: $${sum.toLocaleString('en-US')}\n(Estimate before any annual contract discount. Jordan confirms the final quote.)`,
+    message: `${lines.join('\n')}\nTotal for one visit (all done the same day): $${sum.toLocaleString('en-US')}\n(Estimate before any annual contract discount. Jordan confirms the final quote.)`,
   };
 }
 
