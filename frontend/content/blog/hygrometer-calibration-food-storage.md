@@ -1,7 +1,7 @@
 ---
 title: "Hygrometer Calibration for Food and Supplement Storage"
 seoTitle: "Hygrometer Calibration for Food Storage"
-date: 2027-01-20
+date: 2027-02-10
 excerpt: Humidity matters for dry ingredients, supplements, and packaging. Why storage hygrometers drift, how they're calibrated, and how often to do it.
 draft: false
 ---

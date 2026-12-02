@@ -1,7 +1,7 @@
 ---
 title: "Metal Detector Test Pieces Explained: Types, Materials, and Certificates"
 seoTitle: "Metal Detector Test Pieces Explained"
-date: 2027-01-06
+date: 2027-01-20
 excerpt: Test cards, wands, balls, and test tablets: what metal detector test pieces are made of, how they're certified, and how to look after them.
 draft: false
 ---

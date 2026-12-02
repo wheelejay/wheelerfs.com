@@ -1,7 +1,7 @@
 ---
 title: "Metal Detector Testing and Certification: Standards, Checks, and What Your Certificate Should Show"
 seoTitle: "Metal Detector Testing & Certification Explained"
-date: 2026-12-09
+date: 2027-01-06
 excerpt: What metal detector testing and certification really involve, which industry standards apply, and how to tell a meaningful certificate from a piece of paper.
 draft: false
 ---

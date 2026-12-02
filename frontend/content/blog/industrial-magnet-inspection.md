@@ -1,7 +1,7 @@
 ---
 title: "Industrial Magnet Inspection: A Practical Guide for Food Plants"
 seoTitle: "Industrial Magnet Inspection for Food Plants"
-date: 2027-01-13
+date: 2027-02-03
 excerpt: How to inspect grate, drawer, plate, and in-line magnets in a food plant, what to record, and what the metal they catch tells you.
 draft: false
 ---

@@ -1,7 +1,7 @@
 ---
 title: "SQF and BRCGS Metal Detection Requirements: What Auditors Check"
 seoTitle: "SQF & BRCGS Metal Detection Requirements"
-date: 2026-12-03
+date: 2026-12-09
 excerpt: What SQF and BRCGS expect from your metal detectors and X-ray systems, the records auditors ask for, and the most common findings.
 draft: false
 ---
