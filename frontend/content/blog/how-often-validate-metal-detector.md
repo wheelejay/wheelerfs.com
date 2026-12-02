@@ -73,3 +73,7 @@ Read the full walkthrough: [What Happens During a Metal Detector or X-Ray Valida
 Verify often, validate at least annually, and revalidate whenever something significant changes. Most importantly, document why you chose your frequencies, because that reasoning is what auditors look for.
 
 Learn more about our [metal detector validation](/services/metal-detector-validation) for Utah food manufacturers.
+
+**Free download:** our [metal detector verification log (PDF)](/downloads/wheeler-metal-detector-verification-log.pdf), with a one-page guide to running operator checks. More logs on our [free resources](/resources/) page.
+
+**Validating in Utah?** We come to you, from Logan to Spanish Fork. Most detectors take about an hour each. [Contact us](/#contact) to schedule.

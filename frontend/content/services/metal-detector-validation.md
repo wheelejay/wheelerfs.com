@@ -1,7 +1,7 @@
 ---
 title: Metal Detector Validation
-seoTitle: Utah Metal Detector Validation & Calibration
-excerpt: Utah metal detector validation and calibration. HACCP critical control point testing with certified test pieces and an audit-ready certificate per unit.
+seoTitle: Metal Detector Validation Services in Utah
+excerpt: Metal detector validation services in Utah, including calibration. HACCP critical control point testing with certified test pieces and an audit-ready certificate per unit.
 icon: /icons/shield.png
 price: $650
 priceNote: first unit · $250 each additional unit on the same visit

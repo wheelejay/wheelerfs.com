@@ -1,8 +1,8 @@
 ---
 title: What Size Test Pieces Should You Use for Metal Detector Testing?
-seoTitle: Choosing Metal Detector Test Piece Sizes
+seoTitle: Metal Detector Test Piece Sizes and Standards
 date: 2026-10-28
-excerpt: How to choose, justify, and care for ferrous, non-ferrous, and stainless steel metal detector test pieces, and what auditors expect to see.
+excerpt: Metal detector test piece sizes and standards: how to choose ferrous, non-ferrous, and stainless steel sizes, and what auditors expect.
 draft: false
 ---
 
@@ -21,6 +21,17 @@ The smallest piece of metal a detector can reliably find depends on:
 - **Line speed and product temperature.** Both can affect performance.
 
 Because of all this, two plants making similar products on different lines can end up with different test piece sizes, and both can be correct.
+
+## Is there a standard for metal detector test pieces?
+
+There's no single regulation that sets test piece sizes for every food plant. The requirements come from a few places:
+
+- **FDA hazard guidance.** Hard or sharp objects 7 to 25 mm long are treated as a potential injury hazard, so your detection limits need to sit well below that.
+- **Customer and retailer codes.** Many brand owners and retailers publish their own maximum sizes for each metal type and product size. If you supply them, their numbers are your standard.
+- **Certification schemes.** SQF and BRCGS don't set sizes, but they require you to define them, justify them, and test with them at a set frequency.
+- **The test pieces themselves.** A certified test piece holds a metal sphere of a stated diameter, with a certificate showing its size and tolerance. Test pieces come as cards, sticks or wands, and balls or pucks, but the size always refers to the sphere's diameter in millimeters.
+
+Your own "standard" is the documented list of sizes for each line and product, and the reasoning behind them.
 
 ## How to choose your sizes
 
@@ -58,6 +69,8 @@ Test pieces get dropped, worn, and lost. Make it part of your program to:
 - **Store them securely** and keep a log of who uses them, so a test piece never ends up in product
 - **Reconcile them** at the end of each shift
 
+**Free download:** our [metal detector verification log (PDF)](/downloads/wheeler-metal-detector-verification-log.pdf), with a one-page guide to running operator checks. More logs on our [free resources](/resources/) page.
+
 ## Test the hardest case
 
 When you verify, put the test piece where detection is hardest: in or with the product, through the **center of the aperture**, and at the leading and trailing edges. Taping a test piece to the top of a package puts it in the most sensitive position, which makes the detector look better than it really is.
@@ -70,4 +83,6 @@ During a validation, we confirm that every size in your specification is detecte
 
 The right test piece size is the smallest one your detector can reliably find in your product, at or below what your customers require, using certified pieces in good condition. Most importantly, document your reasoning.
 
-Need help confirming your sizes? Learn about our [metal detector validation](/services/metal-detector-validation) for Utah food plants, or [contact us](/#contact).
+Need help confirming your sizes? Learn about our [metal detector validation](/services/metal-detector-validation) for Utah food plants.
+
+**Validating in Utah?** We come to you, from Logan to Spanish Fork. Most detectors take about an hour each. [Contact us](/#contact) to schedule.

@@ -1,6 +1,6 @@
 ---
 title: "Metal Detector vs. X-Ray Inspection: Which Does Your Food Plant Need?"
-seoTitle: "Metal Detector vs. X-Ray Inspection for Food Plants"
+seoTitle: "X-Ray vs. Metal Detection in Food Plants"
 date: 2026-10-21
 excerpt: Metal detector or X-ray inspection? Compare what each detects, where each struggles, and how to choose the right one for your food products and packaging.
 draft: false
@@ -78,6 +78,8 @@ Whichever technology you choose, your food safety plan needs proof that it works
 - An audit-ready report for each unit
 
 At Wheeler Food Safety, we validate both [metal detectors](/services/metal-detector-validation) and [X-ray inspection systems](/services/x-ray-system-validation) for food manufacturers across Utah. If something fails, we adjust and retest on the spot until the system passes.
+
+**Free downloads:** our [metal detector verification log](/downloads/wheeler-metal-detector-verification-log.pdf) and [X-ray inspection verification log](/downloads/wheeler-x-ray-verification-log.pdf), each with a one-page guide for operators. See all our [free resources](/resources/).
 
 ## The bottom line
 
