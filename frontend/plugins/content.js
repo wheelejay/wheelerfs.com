@@ -12,7 +12,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { marked } from 'marked';
-import { RESOURCES_TITLE, RESOURCES_INTRO, downloads, guideSlugs, pdfUrl } from '../src/resources.js';
+import { RESOURCES_TITLE, RESOURCES_META_TITLE, RESOURCES_INTRO, downloads, guideSlugs, pdfUrl } from '../src/resources.js';
 
 const SITE_URL = 'https://wheelerfs.com';
 const SITE_NAME = 'Wheeler Food Safety';
@@ -241,7 +241,7 @@ function prerender(outDir, { posts, episodes, services }) {
     },
     {
       route: '/resources',
-      title: `${RESOURCES_TITLE} | ${SITE_NAME}`,
+      title: `${RESOURCES_META_TITLE} | ${SITE_NAME}`,
       description: RESOURCES_INTRO,
       body: resourcesHtml(posts),
     },

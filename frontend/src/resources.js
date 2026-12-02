@@ -4,6 +4,8 @@
 // public/downloads/previews/ (same name, .jpg), and add an entry below.
 
 export const RESOURCES_TITLE = 'Free Resources';
+// Browser-tab and Google title for the page (the heading on the page stays RESOURCES_TITLE).
+export const RESOURCES_META_TITLE = 'Free Metal Detector, X-Ray & Magnet Log Templates';
 export const RESOURCES_INTRO =
   'Free, printable logs and plain-English guides for food and supplement plants. Copy them, use them on your lines, and share them with your team.';
 
