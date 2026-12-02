@@ -85,3 +85,7 @@ Plan to validate each detector at least once a year, and again whenever somethin
 ## The bottom line
 
 A metal detector protects your customers only if it's set up correctly for your products and backed by documentation that proves it. Validation gives you that proof, and it gives your auditor confidence that your program is under control.
+
+**Free downloads:** our [metal detector validation checklist (PDF)](/downloads/wheeler-metal-detector-validation-checklist.pdf), a template covering every step above, and our [metal detector verification log (PDF)](/downloads/wheeler-metal-detector-verification-log.pdf) for daily checks. More on our [free resources](/resources/) page.
+
+**Validating in Utah?** We come to you, from Logan to Spanish Fork. Most detectors take about an hour each. [Contact us](/#contact) to schedule.

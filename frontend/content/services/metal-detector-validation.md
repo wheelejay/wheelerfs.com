@@ -1,7 +1,7 @@
 ---
 title: Metal Detector Validation
-seoTitle: Utah Metal Detector Validation & Calibration
-excerpt: Utah metal detector validation and calibration. HACCP critical control point testing with certified test pieces and an audit-ready certificate per unit.
+seoTitle: Metal Detector Validation Services in Utah
+excerpt: Metal detector validation services in Utah, including calibration. HACCP critical control point testing with certified test pieces and an audit-ready certificate per unit.
 icon: /icons/shield.png
 price: $650
 priceNote: first unit · $250 each additional unit on the same visit
@@ -28,7 +28,7 @@ In most food plants, the metal detector is a **critical control point (CCP)** in
 - When you add a new product, package type, or line speed
 - When a customer or certification body requires it
 
-**Free download:** our [metal detector verification log (PDF)](/downloads/wheeler-metal-detector-verification-log.pdf), with a one-page guide to running operator checks.
+**Free downloads:** our [metal detector verification log (PDF)](/downloads/wheeler-metal-detector-verification-log.pdf) for daily checks, and our [metal detector validation checklist (PDF)](/downloads/wheeler-metal-detector-validation-checklist.pdf) for your annual validation.
 
 ## Your metal detector as a HACCP critical control point
 

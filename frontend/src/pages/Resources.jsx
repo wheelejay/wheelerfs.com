@@ -1,10 +1,10 @@
 import { Link } from 'react-router-dom';
 import { posts } from 'virtual:content';
 import usePageMeta from '../usePageMeta';
-import { RESOURCES_TITLE, RESOURCES_INTRO, downloads, guideSlugs, pdfUrl, previewUrl } from '../resources';
+import { RESOURCES_TITLE, RESOURCES_META_TITLE, RESOURCES_INTRO, downloads, guideSlugs, pdfUrl, previewUrl } from '../resources';
 
 const Resources = () => {
-  usePageMeta({ title: `${RESOURCES_TITLE} | Wheeler Food Safety`, description: RESOURCES_INTRO });
+  usePageMeta({ title: `${RESOURCES_META_TITLE} | Wheeler Food Safety`, description: RESOURCES_INTRO });
   const guides = guideSlugs.map((slug) => posts.find((p) => p.slug === slug)).filter(Boolean);
 
   return (

@@ -1,14 +1,14 @@
 ---
 title: "Free Metal Detector Verification Log (and How to Run a Verification Check)"
-seoTitle: "Free Metal Detector Verification Log Template"
+seoTitle: "Free Metal Detector Log & Checklist Form (PDF)"
 date: 2026-11-13
-excerpt: Download a free, printable metal detector verification log for your CCP, plus a step-by-step guide to running operator checks the way auditors expect.
+excerpt: Free printable metal detector log and checklist form for your CCP, plus a step-by-step guide to running checks the way auditors expect.
 draft: false
 ---
 
 Every metal detector on a critical control point needs a record that it was checked, and that it worked. That record is your **verification log**, and it's one of the first things an auditor asks to see.
 
-We've put together a free, printable log you can use on your lines, along with how to run the checks properly.
+We've put together a free, printable log you can use on your lines as your metal detector check form, along with how to run the checks properly.
 
 **[Download the free Metal Detector Verification Log (PDF)](/downloads/wheeler-metal-detector-verification-log.pdf)**
 
@@ -68,6 +68,8 @@ Running X-ray inspection or magnets too? We have matching free logs:
 
 - **[X-Ray Inspection Verification Log (PDF)](/downloads/wheeler-x-ray-verification-log.pdf)**: the same checks, with an extra column for glass, stone, or bone test pieces
 - **[Magnet Inspection & Cleaning Log (PDF)](/downloads/wheeler-magnet-inspection-log.pdf)**: condition, captured metal, cleaning, and re-installation for every magnet
+
+For your annual validation, use our **[Metal Detector Validation Checklist (PDF)](/downloads/wheeler-metal-detector-validation-checklist.pdf)**.
 
 ## Verification isn't validation
 

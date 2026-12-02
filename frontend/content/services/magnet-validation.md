@@ -1,7 +1,7 @@
 ---
 title: Magnet Validation
-seoTitle: Magnet Validation Services in Utah
-excerpt: Independent magnet validation for Utah food manufacturers, including visual inspection, magnetic strength testing, capture efficiency testing, and a detailed report.
+seoTitle: Industrial Magnet Inspection & Validation in Utah
+excerpt: Industrial magnet inspection and validation for Utah food manufacturers: visual inspection, magnetic strength testing, capture efficiency testing, and a detailed report.
 icon: /icons/magnet.png
 price: $350
 priceNote: first unit · $150 each additional unit on the same visit

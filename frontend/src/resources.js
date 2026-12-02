@@ -4,6 +4,8 @@
 // public/downloads/previews/ (same name, .jpg), and add an entry below.
 
 export const RESOURCES_TITLE = 'Free Resources';
+// Browser-tab and Google title for the page (the heading on the page stays RESOURCES_TITLE).
+export const RESOURCES_META_TITLE = 'Free Metal Detector, X-Ray & Magnet Log Templates';
 export const RESOURCES_INTRO =
   'Free, printable logs and plain-English guides for food and supplement plants. Copy them, use them on your lines, and share them with your team.';
 
@@ -15,6 +17,14 @@ export const downloads = [
       'Record routine operator checks on a metal detector CCP: ferrous, non-ferrous, and stainless steel test pieces, reject bin, fail-safes, corrective actions, and QA sign-off.',
     pages: 'Page 1: the log. Page 2: how to run a metal detector check.',
     guide: 'metal-detector-verification-log',
+    service: { slug: 'metal-detector-validation', label: 'Metal detector validation' },
+  },
+  {
+    file: 'wheeler-metal-detector-validation-checklist',
+    title: 'Metal Detector Validation Checklist',
+    description:
+      'A template for your annual metal detector validation: preparation and records, reject system and fail-safe checks, a detection testing grid for every product and position, and sign-off.',
+    pages: 'Pages 1–2: the checklist. Page 3: how to validate a metal detector.',
     service: { slug: 'metal-detector-validation', label: 'Metal detector validation' },
   },
   {
